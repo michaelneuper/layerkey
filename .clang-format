@@ -1,0 +1,23 @@
+# -*- mode: yaml -*-
+BasedOnStyle: LLVM
+
+BreakBeforeBraces: Custom
+BraceWrapping:
+    AfterFunction: true
+    AfterClass: false
+    AfterControlStatement: false
+    AfterEnum: false
+    AfterNamespace: false
+    BeforeElse: false
+    IndentBraces: false
+
+IndentCaseLabels: true
+IndentPPDirectives: AfterHash
+SeparateDefinitionBlocks: Always
+IndentWidth: 4
+TabWidth: 4
+UseTab: ForIndentation
+ColumnLimit: 80
+AlignConsecutiveDeclarations: true
+AlignTrailingComments: true
+AllowShortIfStatementsOnASingleLine: WithoutElse
